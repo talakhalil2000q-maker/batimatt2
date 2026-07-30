@@ -1,0 +1,6 @@
+{
+  "name": "BATIMATT",
+  "description": "Premium interior finishing, custom furniture, and commercial & residential project showcase for Batimatt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
